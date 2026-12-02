@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 dependencies = [
-    "hardware_device_base @ git+https://github.com/COO-Utilities/hardware_device_base.git",
+    "hardware_device_base @ git+https://github.com/COO-Utilities/hardware_device_base.git@v1.0.2",
     "pymcprotocol>=0.3.0",
 ]
 
