@@ -1,5 +1,7 @@
 # HISPEC Fiber Switcher
 
+[![TeamCity](https://img.shields.io/github/checks-status/COO-Utilities/hispec-fiber-switcher/main?label=TeamCity)](http://plum.caltech.edu:8112/buildConfiguration/CooUtilities_hispec_fiber_switcher) [![version](https://img.shields.io/github/v/tag/COO-Utilities/hispec-fiber-switcher?sort=semver&label=version)](https://github.com/COO-Utilities/hispec-fiber-switcher/tags) ![python](https://img.shields.io/badge/python-%E2%89%A53.10-blue) <!-- teamcity-status -->
+
 A Python driver for the fiber-optic port switcher PLC used by HISPEC. The
 switcher routes a fiber between a 13-position "Port A" selector and a
 5-position "Port B" selector and inserts/retracts the connector at
